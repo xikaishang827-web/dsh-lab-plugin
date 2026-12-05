@@ -1,0 +1,9 @@
+{
+  "name": "@xikaishang827-web/dsh-lab-plugin",
+  "version": "0.1.0",
+  "description": "DSH personal plugin: auto-provision the cloud-ci-runner skill",
+  "type": "module",
+  "main": "index.js",
+  "files": ["index.js", "skills"],
+  "license": "MIT"
+}
